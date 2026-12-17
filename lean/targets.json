@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010605-AA4F-MinimumCirclesDeterminedByNonconcyclicPoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bf631e2f492a48e7bef7259dff3260208686019f51856f88438e05997f0b8009",
+      "source": {
+        "revision": "0c1ce421525206e81e55462049b72d3275c49d38",
+        "path": "README.md",
+        "sha256": "efbd81c5f01be0008ff2f9d635dc1fed1f91baaa1af2d3bfe892a5784e83469c",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 245, item 4, paragraph beginning “Let there be given” and asking for the minimum number of circles.",
+        "prior_credit": "Erdős posed the question in 1961. Cambie, Paliy and Wrona explicitly record the zero minimum for the literal reading in the opening paragraph of their 2026 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $m(n)$ be the smallest number of distinct circles determined by a set of $n$ points in the Euclidean plane that do not all lie on a single circle. Then $m(n)=0$ for every $n\\ge 3$. In particular, the bound is attained by taking $n$ distinct points on a line.",
+          "title": "The literal version of Erdős Problem 506 on the minimum number of determined circles",
+          "value": "The exact minimum makes explicit the effect of admitting a collinear point set under the published wording."
+        },
+        "zh": {
+          "statement": "设 $m(n)$ 是欧氏平面中恰有 $n$ 个点且不全共圆的点集所确定的不同圆的最小数目。对每个 $n\\ge 3$，都有 $m(n)=0$。在同一直线上取 $n$ 个不同点即可达到这个最小值。",
+          "title": "埃尔德什第 506 题字面版本中不全共圆的点集所确定的圆的最小数目",
+          "value": "精确最小值说明，原题的字面条件允许共线点集时会得到怎样的结果。"
+        }
+      }
+    }
+  }
 }
